@@ -1,7 +1,23 @@
-- 👋 Olá, eu sou o **Pedro Ferreira**.
-- 🎓 Cursando **Ciência da Computação** na Escola Superior Dom Helder Câmara. Técnico em Informática pelo **CEFET-MG (UFCI-MG)**
-- 🛠️ Trabalhando com **Python (Flask), JavaScript e PostgreSQL**.
-- 💻 Sou **desenvolvedor Full Stack**, com experiência profissional em Python, JavaScript e PostgreSQL. Tenho direcionado meus estudos para **Engenharia de Dados**, com foco em SQL, modelagem de dados, processos ETL/ELT e construção de pipelines.
+<h1 align="center">Olá, eu sou o Pedro Ferreira 👋</h1>
+<p align="center">
+  <strong>Desenvolvedor Full Stack | Direcionando carreira para Engenharia de Dados</strong><br>
+  Python • SQL • PostgreSQL • ETL/ELT • Modelagem de Dados
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedro-lmf" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:pedrolucasmoreira123321@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+- 💼 Estagiário de Desenvolvimento Web Full Stack na **4mti**, atuando com **Python (Flask)**, **JavaScript** e **PostgreSQL** na manutenção evolutiva de sistemas, refatoração de código e otimização de consultas SQL.
+- 🎓 Graduando em **Ciência da Computação** na Escola Superior Dom Helder Câmara e Técnico em Informática pelo **CEFET-MG (UFCI-MG)**.
+- 📊 Direcionando minha carreira para **Engenharia de Dados**, aplicando boas práticas de engenharia de software na construção de pipelines **ETL/ELT**, modelagem relacional/dimensional e qualidade de dados.
 
 ---
 
@@ -50,3 +66,13 @@
   <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
 </p>
+
+---
+
+### 📂 Projetos em Destaque
+
+| Projeto | Foco Técnico | Stack | Código |
+| :--- | :--- | :--- | :--- |
+| **Pipeline ETL Financeiro** | Extração automatizada de dados públicos financeiros, tratamento, validação de qualidade e estruturação analítica. | Python, Pandas, SQL, ETL | [Repositório](https://github.com/Pedro867/pipeline-etl-financeiro) |
+| **FastAPI Movie Catalog** | API RESTful modular com validação de schemas, persistência relacional e testes automatizados. | Python, FastAPI, PostgreSQL, Pytest | [Repositório](https://github.com/Pedro867/fastapi-movie-catalog) |
+| **To-do List Application** | Aplicação web full stack com banco PostgreSQL em nuvem, deploy contínuo e suíte de testes. | Python, Flask, PostgreSQL, Pytest | [Repositório](https://github.com/Pedro867/To-do-List) |
