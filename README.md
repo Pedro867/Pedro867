@@ -15,7 +15,7 @@
 
 ---
 
-- 💼 Estagiário de Desenvolvimento Web Full Stack na **4mti**, atuando com **Python (Flask)**, **JavaScript** e **PostgreSQL** na manutenção evolutiva de sistemas, refatoração de código e otimização de consultas SQL.
+- 💼 Desenvolvedor Web Full Stack na **4mti**, atuando com **Python (Flask)**, **JavaScript** e **PostgreSQL** na manutenção evolutiva de sistemas, refatoração de código e otimização de consultas SQL.
 - 🎓 Graduando em **Ciência da Computação** na Escola Superior Dom Helder Câmara e Técnico em Informática pelo **CEFET-MG (UFCI-MG)**.
 - 📊 Direcionando minha carreira para **Engenharia de Dados**, aplicando boas práticas de engenharia de software na construção de pipelines **ETL/ELT**, modelagem relacional/dimensional e qualidade de dados.
 
